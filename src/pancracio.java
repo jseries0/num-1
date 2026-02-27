@@ -13,6 +13,7 @@ public class pancracio {
         this.saludable = saludable;
     }
 
+
     public String getNombre() {
         return nombre;
     }
@@ -53,6 +54,16 @@ public class pancracio {
         this.saludable = saludable;
     }
 
+    @Override
+    public String toString() {
+        return "pancracio{" +
+                "nombre='" + nombre + '\'' +
+                ", especie='" + especie + '\'' +
+                ", edad=" + edad +
+                ", peso=" + peso +
+                ", saludable=" + saludable +
+                '}';
+    }
 
     public int cumplirAnios(int cantidad) {
         edad += cantidad;
