@@ -54,6 +54,11 @@ public class pancracio {
         this.saludable = saludable;
     }
 
+    public void cambiarsalud(boolean saludable){
+        this.saludable=saludable;
+
+    }
+
     @Override
     public String toString() {
         return "pancracio{" +
@@ -74,10 +79,10 @@ public class pancracio {
         return edad;
     }
 
-    public double variarPeso(int kilos) {
-        peso += kilos;
+    public double variarPeso(double kilos) {
+        this.peso += kilos;
 
-        return 0;
+        return peso;
     }
 
     public double consultarpeso() {
@@ -92,7 +97,7 @@ public class pancracio {
             return false;
         }
     }
-    public void ficha (String nombre,String especie,int edad,double peso,boolean saludable){
+    public void mostrarficha (){
         System.out.println("el nombre es : "+nombre);
         System.out.println("la especies es:"+especie);
         System.out.println("su edad es: "+edad);
